@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MK\\Desktop\\Full Stack application\\ASP.NETCoreWebAPI\\ASP.NET Core Web API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1ABDEF-6E62-4640-9C83-9CADBD99701E}|ASP.NET Core Web API.csproj|c:\\users\\mk\\desktop\\full stack application\\asp.netcorewebapi\\asp.net core web api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1ABDEF-6E62-4640-9C83-9CADBD99701E}|ASP.NET Core Web API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A1ABDEF-6E62-4640-9C83-9CADBD99701E}|ASP.NET Core Web API.csproj|c:\\users\\mk\\desktop\\full stack application\\asp.netcorewebapi\\asp.net core web api\\controllers\\dcandidatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A1ABDEF-6E62-4640-9C83-9CADBD99701E}|ASP.NET Core Web API.csproj|solutionrelative:controllers\\dcandidatecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MK\\Desktop\\Full Stack application\\ASP.NETCoreWebAPI\\ASP.NET Core Web API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\MK\\Desktop\\Full Stack application\\ASP.NETCoreWebAPI\\ASP.NET Core Web API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T11:16:17.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DCandidateController.cs",
+              "DocumentMoniker": "C:\\Users\\MK\\Desktop\\Full Stack application\\ASP.NETCoreWebAPI\\ASP.NET Core Web API\\Controllers\\DCandidateController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DCandidateController.cs",
+              "ToolTip": "C:\\Users\\MK\\Desktop\\Full Stack application\\ASP.NETCoreWebAPI\\ASP.NET Core Web API\\Controllers\\DCandidateController.cs",
+              "RelativeToolTip": "Controllers\\DCandidateController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T11:16:16.356Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

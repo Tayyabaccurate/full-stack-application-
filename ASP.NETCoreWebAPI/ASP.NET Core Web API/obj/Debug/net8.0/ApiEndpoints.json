@@ -1,0 +1,111 @@
+[
+  {
+    "ContainingType": "ASP.NET_Core_Web_API.Controllers.DCandidateController",
+    "Method": "GetDCandidates",
+    "RelativePath": "api/DCandidate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[ASP.NET_Core_Web_API.Models.DCandidate, ASP.NET Core Web API, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ASP.NET_Core_Web_API.Controllers.DCandidateController",
+    "Method": "PostDCandidate",
+    "RelativePath": "api/DCandidate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dCandidate",
+        "Type": "ASP.NET_Core_Web_API.Models.DCandidate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ASP.NET_Core_Web_API.Models.DCandidate",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ASP.NET_Core_Web_API.Controllers.DCandidateController",
+    "Method": "GetDCandidate",
+    "RelativePath": "api/DCandidate/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "ASP.NET_Core_Web_API.Models.DCandidate",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ASP.NET_Core_Web_API.Controllers.DCandidateController",
+    "Method": "PutDCandidate",
+    "RelativePath": "api/DCandidate/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dCandidate",
+        "Type": "ASP.NET_Core_Web_API.Models.DCandidate",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ASP.NET_Core_Web_API.Controllers.DCandidateController",
+    "Method": "DeleteDCandidate",
+    "RelativePath": "api/DCandidate/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
